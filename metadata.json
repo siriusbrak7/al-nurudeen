@@ -1,0 +1,8 @@
+{
+  "name": "Al-Nurudeen Islamic Basic School",
+  "description": "Official website for Al-Nurudeen Islamic Basic School, a GES public school in Kasoa Akweley, featuring academic info and a sponsorship portal.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
